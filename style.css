@@ -1,0 +1,329 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&display=swap');
+
+:root {
+    --bg-dark: #18191a;
+    --bg-card: #232325;
+    --text-main: #fff;
+    --text-secondary: #b3b3b3;
+    --accent: #ffd95a;
+    --card-radius: 18px;
+    --transition: 0.2s;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Montserrat', Arial, sans-serif;
+    background: var(--bg-dark);
+    color: var(--text-main);
+    min-height: 100vh;
+}
+
+.container {
+    display: flex;
+    min-height: 100vh;
+}
+
+.sidebar {
+    background: var(--bg-card);
+    width: 320px;
+    padding: 40px 30px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-radius: var(--card-radius);
+    margin: 24px 0 24px 24px;
+    box-shadow: 0 8px 32px rgba(0,0,0,0.25);
+    min-height: 90vh;
+}
+
+.profile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 32px;
+}
+
+.avatar {
+    width: 110px;
+    height: 110px;
+    background: #333;
+    border-radius: 24px;
+    margin-bottom: 18px;
+    /* Placeholder for avatar image */
+}
+
+.profile h2 {
+    font-size: 1.6rem;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.role {
+    background: #232325;
+    color: var(--text-secondary);
+    padding: 6px 18px;
+    border-radius: 12px;
+    font-size: 0.95rem;
+    margin-bottom: 18px;
+    display: inline-block;
+}
+
+.contact-info {
+    width: 100%;
+    margin-bottom: 24px;
+}
+
+.info-item {
+    display: flex;
+    align-items: center;
+    margin-bottom: 18px;
+    color: var(--text-secondary);
+}
+
+.info-item i {
+    font-size: 1.3rem;
+    margin-right: 16px;
+    color: var(--accent);
+    background: #222;
+    padding: 10px;
+    border-radius: 12px;
+}
+
+.label {
+    font-size: 0.8rem;
+    color: var(--accent);
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.value {
+    display: block;
+    font-size: 1rem;
+    color: var(--text-main);
+    margin-top: 2px;
+}
+
+.socials {
+    margin-top: auto;
+    display: flex;
+    gap: 18px;
+}
+
+.socials a {
+    color: var(--text-secondary);
+    font-size: 1.2rem;
+    transition: color var(--transition);
+}
+
+.socials a:hover {
+    color: var(--accent);
+}
+
+.main-content {
+    flex: 1;
+    padding: 40px 48px 40px 48px;
+    margin: 24px 24px 24px 0;
+    background: var(--bg-card);
+    border-radius: var(--card-radius);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.18);
+    display: flex;
+    flex-direction: column;
+}
+
+.navbar {
+    display: flex;
+    gap: 32px;
+    margin-bottom: 32px;
+    border-bottom: 1px solid #232323;
+    padding-bottom: 12px;
+}
+
+.navbar a {
+    color: var(--text-secondary);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 1.1rem;
+    padding: 8px 0;
+    transition: color var(--transition), border-bottom var(--transition);
+    border-bottom: 2px solid transparent;
+}
+
+.navbar a.active,
+.navbar a:hover {
+    color: var(--accent);
+    border-bottom: 2px solid var(--accent);
+}
+
+.about h1 {
+    font-size: 2.1rem;
+    font-weight: 700;
+    margin-bottom: 8px;
+}
+
+.underline {
+    width: 48px;
+    height: 4px;
+    background: var(--accent);
+    border-radius: 2px;
+    margin-bottom: 18px;
+}
+
+.about p {
+    color: var(--text-secondary);
+    font-size: 1.08rem;
+    margin-bottom: 10px;
+    line-height: 1.7;
+}
+
+.doing {
+    margin-top: 32px;
+}
+
+.doing h2,
+.testimonials h2,
+.clients h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 18px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 22px;
+}
+
+.card {
+    background: #1a1a1c;
+    border-radius: var(--card-radius);
+    padding: 28px 22px;
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.10);
+    transition: transform var(--transition), box-shadow var(--transition);
+}
+
+.card:hover {
+    transform: translateY(-4px) scale(1.02);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.18);
+}
+
+.card i {
+    font-size: 2.1rem;
+    color: var(--accent);
+    margin-top: 4px;
+}
+
+.card h3 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin-bottom: 6px;
+    color: var(--text-main);
+}
+
+.card p {
+    color: var(--text-secondary);
+    font-size: 1rem;
+}
+
+.testimonials {
+    margin-top: 38px;
+}
+
+.testimonials-cards {
+    display: flex;
+    gap: 24px;
+    margin-top: 12px;
+}
+
+.testimonial-card {
+    background: #1a1a1c;
+    border-radius: var(--card-radius);
+    padding: 22px 18px;
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    min-width: 280px;
+    max-width: 340px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.10);
+}
+
+.testimonial-avatar {
+    width: 56px;
+    height: 56px;
+    background: #333;
+    border-radius: 16px;
+    margin-right: 10px;
+    /* Placeholder for testimonial avatar */
+}
+
+.testimonial-card h4 {
+    font-size: 1.08rem;
+    font-weight: 700;
+    margin-bottom: 4px;
+    color: var(--text-main);
+}
+
+.testimonial-card p {
+    color: var(--text-secondary);
+    font-size: 0.98rem;
+}
+
+.clients {
+    margin-top: 38px;
+}
+
+.clients-logos {
+    display: flex;
+    gap: 38px;
+    align-items: center;
+    margin-top: 18px;
+    padding-bottom: 12px;
+    border-bottom: 3px solid var(--accent);
+}
+
+.clients-logos img {
+    filter: grayscale(1) brightness(1.2);
+    height: 60px;
+    object-fit: contain;
+    background: transparent;
+    border-radius: 8px;
+    padding: 4px 0;
+}
+
+@media (max-width: 1100px) {
+    .container {
+        flex-direction: column;
+    }
+    .sidebar {
+        width: 100%;
+        margin: 24px 24px 0 24px;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: flex-start;
+        min-height: unset;
+    }
+    .main-content {
+        margin: 0 24px 24px 24px;
+        padding: 32px 16px;
+    }
+}
+
+@media (max-width: 800px) {
+    .cards {
+        grid-template-columns: 1fr;
+    }
+    .testimonials-cards {
+        flex-direction: column;
+    }
+    .clients-logos {
+        flex-direction: column;
+        gap: 18px;
+    }
+}
